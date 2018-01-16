@@ -1,4 +1,4 @@
 Welcome to the equilibrium wiki =~~~
 test <br>
-<img src="https://github.com/Mikhail22/equilibrium/blob/master/tex1.png" width="566">
+<img src="https://github.com/Mikhail22/equilibrium/blob/master/tex1.png" width="144">
 
